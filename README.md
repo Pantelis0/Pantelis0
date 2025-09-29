@@ -1,6 +1,5 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Pantelis 👋
 
-![GitHub Profile Banner](https://your-image-link.com/banner.png)
 
 ## 🚀 About Me
 I'm a **Student** passionate about **Artificial inteligence and computing**. I love building projects that solve real-world problems and continuously learning new technologies.
