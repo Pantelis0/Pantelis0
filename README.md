@@ -9,7 +9,7 @@ I'm a **Student** passionate about **Artificial inteligence and computing**. I l
 - 👯 I’m looking to collaborate on **Any AI/trading projects**
 - 💬 Ask me about **AI**
 - 📫 How to reach me: **pankef2008@gmail.com**
-- ⚡ Fun fact: **I am 17 years old**
+- ⚡ Fun fact: **I am studying at Brunel Uni**
 
 ---
 
